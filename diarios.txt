@@ -1,0 +1,1 @@
+eu entendi que ele serve para fazermos vários comandos, como o git commit, git init, etc, atraves dele podemos fazer arquivos e passa-los para o git hub e deixa-los salvos la, para poder modifica-los depois se quisermos acrescentar algo a mais.
